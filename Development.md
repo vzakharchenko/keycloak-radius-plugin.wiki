@@ -1,0 +1,17 @@
+# Open Project in ItelliJ Idea
+1. Import Project inside ItelliJ Idea
+2. import Keycloak-plugins as Maven Project
+
+# Run Keycloak in Debug mode
+```
+cd keycloak
+./buildAndStart.sh
+```
+**Http Port**: 8090
+**Debug Port**: 8190
+
+# Debug code in ItelliJ Idea
+1. Run -> Debug -> Edit Configurations...
+2. add a new Configuration (+)
+3. select "Remote"
+4. **host**: localhost **port**: 8190
