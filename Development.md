@@ -5,6 +5,7 @@
 # Run Keycloak in Debug mode
 ```
 cd keycloak
+./init.sh # run only Once.
 ./buildAndStart.sh
 ```
 **Http Port**: 8090
