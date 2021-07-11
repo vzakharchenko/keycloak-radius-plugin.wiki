@@ -5,9 +5,8 @@ NodeJS Example: [](https://github.com/vzakharchenko/keycloak-radius-plugin/tree/
 ## Keycloak Configuration
 
 1. Register WebAuthn Required action ![](../docs/Webauthn1.png) ![](../docs/Webauthn2.png)
-2. Copy a Browser Flow ![](./docs/Webauthn3.png) ![](../docs/Webauthn4.png)
-3a. Modify a new browser Flow to use WebAuthn ![](../docs/Webauthn5.png)
-3b. Modify a new browser Flow to use both Password and WebAuthn ![](../docs/Webauthn6.png)
+2. Copy a Browser Flow ![](../docs/Webauthn3.png) ![](../docs/Webauthn4.png)
+3. Modify a new browser Flow to use WebAuthn ![](../docs/Webauthn5.png). Alternative you can modify a new browser Flow to use both Password and WebAuthn ![](../docs/Webauthn6.png)
 4. Binding  browser flow to WebAuthn browser Flow ![](../docs/Webauthn7.png) alternative you can binding inside your webauthn security client ![](../docs/Webauthn7a.png)
 5. Create  webauthn security client ![](../docs/Webauthn8.png)
 6. added builtin "Session Radius Password" mapper ![](../docs/Webauthn9.png) ![](../docs/Webauthn10.png) ![](../docs/Webauthn11.png)
