@@ -1,6 +1,6 @@
 # Radius WebAuthn authentication
 
-NodeJS Example: [](https://github.com/vzakharchenko/keycloak-radius-plugin/tree/master/Examples/WebAuthnJSExample)
+NodeJS Example: [WebAuthnJSExample](https://github.com/vzakharchenko/keycloak-radius-plugin/tree/master/Examples/WebAuthnJSExample)
 
 ## Keycloak Configuration
 
